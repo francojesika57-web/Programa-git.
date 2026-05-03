@@ -1,0 +1,84 @@
+/* ==== ESTILOS GENERALES ==== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #8A00FF, #7A00F4);
+    height: 100vh;
+    display: flex;
+}
+
+/* ==== CONTENEDORES ==== */
+.form-container {
+    width: 70%;
+    background: #EFD9FF;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+h2 {
+    color: #8A00FF;
+    text-align: center;
+    font-size: 28px;
+}
+
+.line {
+    width: 150px;
+    height: 4px;
+    background: #8A00FF;
+    margin: 10px auto 30px;
+    border-radius: 10px;
+}
+
+/* ==== TABLA DE NÓMINA ==== */
+.tabla-datos {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.tabla-datos th {
+    background: #8A00FF;
+    color: white;
+    padding: 15px;
+}
+
+.tabla-datos td {
+    padding: 12px;
+    border-bottom: 1px solid #DFB8FF;
+    color: #7E45C0;
+    text-align: center;
+}
+
+/* ==== BOTONES Y INPUTS ==== */
+input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.btn {
+    background: #8A00FF;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #70179a;
+}

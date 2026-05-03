@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar Sesión - Nómina</title>
+    <link rel="stylesheet" href="Styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /* Estilos específicos para el círculo de esta página */
+        .login-container {
+            display: flex;
+            width: 100%;
+            height: 100vh;
+        }
+        .left-side {
+            width: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .circle-user {
+            width: 350px;
+            height: 350px;
+            background: #DFB8FF;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .circle-user i {
+            font-size: 150px;
+            color: white;
+        }
+        .right-side {
+            width: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body style="background: #8A00FF; display: block;">
+
+    <div class="login-container">
+        <div class="left-side">
+            <div class="circle-user">
+                <i class="fa-regular fa-user"></i>
+            </div>
+        </div>
+
+        <div class="right-side">
+            <div class="form-container" style="width: 80%; margin: 0;">
+                <h2>BIENVENIDA</h2>
+                <div class="line"></div>
+                <p style="text-align: center; color: #7E45C0; margin-bottom: 30px;">Ingresa tus credenciales para gestionar la nómina.</p>
+                
+                <div style="display: flex; flex-direction: column; gap: 20px; width: 90%; margin: auto;">
+                    <input type="text" placeholder="Usuario" style="padding: 18px; border-radius: 50px; border: none; outline: none; font-size: 16px;">
+                    <input type="password" placeholder="Contraseña" style="padding: 18px; border-radius: 50px; border: none; outline: none; font-size: 16px;">
+                </div>
+
+                <button class="btn" onclick="location.href='Registro.html'">INGRESAR</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
